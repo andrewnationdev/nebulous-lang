@@ -1,0 +1,11 @@
+let x = 15;
+
+fn soma(x, y) {
+    x + y
+}
+
+if (x > 10) {
+    print("X é maior que 10")
+}
+
+print("Hello world")
